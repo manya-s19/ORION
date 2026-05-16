@@ -1,5 +1,6 @@
 {
-	"name": "web",
+	"name": "ORION",
+	"homepage": "https://manya-s19.github.io/ORION/",
 	"type": "module",
 	"version": "0.0.0",
 	"private": true,
